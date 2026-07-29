@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event Registration System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎓 College Event Registration System</h1>
+
+  <!-- Registration Form -->
+  <div class="card">
+    <h2>Register for an Event</h2>
+    <form id="regForm">
+      <div class="form-group">
+        <label for="name">Student Name</label>
+        <input type="text" id="name" placeholder="Enter full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="rollno">Roll Number</label>
+        <input type="text" id="rollno" placeholder="Enter roll number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter email address" required>
+        <div class="error" id="emailError">Please enter a valid email</div>
+      </div>
+
+      <div class="form-group">
+        <label for="department">Department</label>
+        <select id="department" required>
+          <option value="">-- Select Department --</option>
+          <option>Computer Science Engineering</option>
+          <option>Electronics & Communication</option>
+          <option>Mechanical Engineering</option>
+          <option>Electrical Engineering</option>
+          <option>Civil Engineering</option>
+          <option>Information Technology</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="event">Select Event</label>
+        <select id="event" required>
+          <option value="">-- Select Event --</option>
+          <option>Hackathon</option>
+          <option>Paper Presentation</option>
+          <option>Coding Contest</option>
+          <option>Robotics Challenge</option>
+          <option>Cultural Fest</option>
+          <option>Quiz Competition</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </div>
+
+  <!-- Registered Students -->
+  <div class="card">
+    <h2>Registered Students <span class="count-badge" id="countBadge">0</span></h2>
+    <div class="search-bar">
+      <input type="text" id="search" placeholder="Search by name, roll no, or event...">
+    </div>
+    <table id="regTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Roll No</th>
+          <th>Email</th>
+          <th>Department</th>
+          <th>Event</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <div class="empty-msg" id="emptyMsg">No registrations yet. Fill the form above to get started!</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
