@@ -129,3 +129,10 @@ tr:hover {
   margin-top: 4px;
   display: none;
 }
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
